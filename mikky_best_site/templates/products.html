@@ -1,0 +1,37 @@
+{% extends "base.html" %}
+
+{% block content %}
+
+<section class="products-section">
+    <h2>All Products</h2>
+
+    <div class="grid">
+
+        <div class="card">
+            <img src="{{ url_for('static', filename='images/tv.jpg') }}">
+            <h3>Smart TV</h3>
+            <p class="price">₦350,000</p>
+        </div>
+
+        <div class="card">
+            <img src="{{ url_for('static', filename='images/fridge.jpg') }}">
+            <h3>Refrigerator</h3>
+            <p class="price">₦500,000</p>
+        </div>
+
+        <div class="card">
+            <img src="{{ url_for('static', filename='images/washing.jpg') }}">
+            <h3>Washing Machine</h3>
+            <p class="price">₦280,000</p>
+        </div>
+
+        <div class="card">
+            <img src="{{ url_for('static', filename='images/sofa.jpg') }}">
+            <h3>Sofa Set</h3>
+            <p class="price">₦750,000</p>
+        </div>
+
+    </div>
+</section>
+
+{% endblock %}

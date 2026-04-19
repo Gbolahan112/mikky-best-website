@@ -1,0 +1,43 @@
+{% extends "base.html" %}
+
+{% block content %}
+
+<section class="hero">
+    <h2>Best Deals on Electronics & Home Appliances</h2>
+    <p>TVs, Fridges, Washing Machines & Furniture</p>
+    <a href="/products" class="btn">Shop Now</a>
+</section>
+
+<a href="/order" class="btn">Place an Order</a>
+
+<section class="products-section">
+    <h2>Featured Products</h2>
+
+    <div class="grid">
+        <div class="card">
+            <img src="{{ url_for('static', filename='images/tv.jpg') }}">
+            <h3>Smart TV</h3>
+            <p class="price">₦350,000</p>
+        </div>
+
+        <div class="card">
+            <img src="{{ url_for('static', filename='images/fridge.jpg') }}">
+            <h3>Refrigerator</h3>
+            <p class="price">₦500,000</p>
+        </div>
+
+        <div class="card">
+            <img src="{{ url_for('static', filename='images/washing.jpg') }}">
+            <h3>Washing Machine</h3>
+            <p class="price">₦280,000</p>
+        </div>
+
+        <div class="card">
+            <img src="{{ url_for('static', filename='images/sofa.jpg') }}">
+            <h3>Sofa Set</h3>
+            <p class="price">₦750,000</p>
+        </div>
+    </div>
+</section>
+
+{% endblock %}

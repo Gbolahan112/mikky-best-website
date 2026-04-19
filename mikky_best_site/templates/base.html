@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Mikky Best Electronics</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+<body>
+
+<div class="topbar">
+    <span>📞 +2348064515055</span>
+    <span>RC-734316</span>
+</div>
+
+<header class="navbar">
+    <h1 class="logo">MIKKY BEST</h1>
+    <nav>
+        <a href="/">Home</a>
+        <a href="/products">Products</a>
+        <a href="/contact">Contact</a>
+    </nav>
+</header>
+
+{% block content %}{% endblock %}
+
+<footer>
+    <p>NO18 AYO AJILEYE ST, IKORODU, LAGOS</p>
+    <p>© 2026 Mikky Best Electronics Limited</p>
+</footer>
+
+<a href="https://wa.me/2348064515055" class="whatsapp" target="_blank">
+    💬
+</a>
+
+</body>
+</html>
